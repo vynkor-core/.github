@@ -1,20 +1,5 @@
-# Vynkor
+# .github
 
-**Your personal cloud. One kernel, any language, any device.**
-
-A tiny Rust daemon (`vyn`) that turns a laptop into a private cloud. Plugins — AI, storage, automations — run as isolated processes over Unix sockets. Your phone becomes a remote device. No vendor, no cloud account.
-
-## Ecosystem
-
-| Repo | Binary | What it does |
-|---|---|---|
-| [**vynkor**](https://github.com/vynkor-core/vynkor) | `vyn` | Plugin kernel — process supervisor, IPC router (UDS), REST/WebSocket + JWT |
-| [**vynkor-wire**](https://github.com/vynkor-core/vynkor-wire) | — | Wire protocol — framing, MAC, Protobuf types. Single source of truth |
-| [**vynkor-manager**](https://github.com/vynkor-core/vynkor-manager) | `vynm` | Plugin manager — installs/updates from registries via signed artifacts + drop-ins |
-| [**vynkor-sdk**](https://github.com/vynkor-core/vynkor-sdk) | — | Rust SDK — `Plugin` trait + async client (UDS/WebSocket) |
-| [**vynkor-sdk-cpp**](https://github.com/vynkor-core/vynkor-sdk-cpp) | — | C++ SDK — `Plugin` + client, parity with Rust |
-| [**vynkor-sdk-python**](https://github.com/vynkor-core/vynkor-sdk-python) | — | Python SDK — `Plugin` + asyncio client, parity with Rust |
-| [**vynkor-plugins**](https://github.com/vynkor-core/vynkor-plugins) | — | Official plugins and registry index consumed by `vynm` |
-| [**vynkor-client-android**](https://github.com/vynkor-core/vynkor-client-android) | — | Android companion — phone as remote device (`my-phone.*` over WebSocket) |
-
-One config `~/.config/vyn/config.yaml` for both `vyn` and `vynm`. Plugins in `~/.local/lib/vyn/plugins/`, socket at `$XDG_RUNTIME_DIR/vyn.sock`.
+Shared files of the [vynkor-core](https://github.com/vynkor-core) organization: the
+[profile page](profile/README.md), the contribution guide, and the issue and pull request
+templates that repositories without their own use.
